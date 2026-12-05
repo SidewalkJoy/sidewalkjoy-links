@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sidewalkjoyllc.sidewalkjoy.beta",
+      "sha256_cert_fingerprints": [
+        "78:7A:EC:BA:78:4D:B4:8D:28:40:28:0B:D6:C7:B3:D9:F1:87:89:E2:0D:14:95:F3:91:3F:97:0A:D7:DF:7E:F3",
+        "BF:A8:BE:B3:CC:FF:4A:2A:AE:04:69:FF:FB:6B:F4:E1:2E:A8:B0:34:E8:FA:F1:0D:C7:FD:47:2E:97:6A:24:8A",
+        "F6:D0:AA:DE:11:D3:93:DB:5D:CD:D0:28:EE:03:93:08:F7:71:B9:AA:8F:2F:DF:4B:76:98:BD:18:CF:E7:81:AB"
+      ]
+    }
+  }
+]
