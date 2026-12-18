@@ -2,7 +2,7 @@
 
 The website at [map.sidewalkjoy.com](https://map.sidewalkjoy.com), hosted on GitHub Pages. It makes Sidewalk Joy spot links open the iOS app or App Clip, and shows a "Download the app" page with a link preview to everyone else.
 
-This is temporary hosting while the iOS app runs on the Google My Maps data. When the database launches, map.sidewalkjoy.com moves back to the server ([sidewalkjoy-map](https://github.com/noahemmet/sidewalkjoy-map)), and this repo can be archived.
+This is temporary hosting while the iOS app runs on the Google My Maps data. When the database launches, map.sidewalkjoy.com moves back to the server ([sidewalkjoy-site](https://github.com/noahemmet/sidewalkjoy-site)), and this repo can be archived.
 
 ## What's here
 
