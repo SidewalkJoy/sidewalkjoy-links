@@ -3,11 +3,12 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.sidewalkjoyllc.sidewalkjoy.beta",
+      "package_name": "com.sidewalkjoyllc.sidewalkjoy",
       "sha256_cert_fingerprints": [
-        "78:7A:EC:BA:78:4D:B4:8D:28:40:28:0B:D6:C7:B3:D9:F1:87:89:E2:0D:14:95:F3:91:3F:97:0A:D7:DF:7E:F3",
-        "BF:A8:BE:B3:CC:FF:4A:2A:AE:04:69:FF:FB:6B:F4:E1:2E:A8:B0:34:E8:FA:F1:0D:C7:FD:47:2E:97:6A:24:8A",
-        "F6:D0:AA:DE:11:D3:93:DB:5D:CD:D0:28:EE:03:93:08:F7:71:B9:AA:8F:2F:DF:4B:76:98:BD:18:CF:E7:81:AB"
+        "97:29:47:BF:51:B8:11:88:AA:B2:93:0E:53:6E:4C:37:5A:7C:4D:EB:41:C0:24:12:20:D2:FA:78:6A:BB:A5:18",
+        "95:F9:8F:3A:64:AA:54:91:CE:8C:EF:03:5D:D8:C5:97:E5:8C:A8:6F:59:B7:AD:AD:AF:52:8E:00:C6:3A:D6:B0",
+        "FD:58:01:96:25:F6:6A:6B:7A:4D:85:4D:BB:BC:78:E5:04:B6:5A:BF:72:FA:94:C1:7D:6C:34:EB:EC:E6:D0:DA",
+        "A1:FB:DD:CF:32:11:B1:ED:8F:54:D9:62:05:67:79:26:DA:F2:59:F8:B0:E8:34:82:D3:E4:EB:B5:53:DF:28:65"
       ]
     }
   }
